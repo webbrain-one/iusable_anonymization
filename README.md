@@ -1,3 +1,5 @@
+
+
 > [!WARNING]
 > This project has been archived and is no longer actively maintained. It remains available as open source for anyone who'd like to build on it — just be sure to update dependencies before use. A future version may come eventually, but there's no timeline for that at present.
 
@@ -30,7 +32,7 @@ A Vue 3 application for anonymizing text by detecting and replacing sensitive en
 Built with Vue 3, Vite, Tailwind CSS, and DaisyUI.
 
 ### Important
-You need to add the models and the pdfjs worker to the project manually. See Readme.md in /public for precise instructions.
+You need to add the models and the pdfjs worker to the project manually. See README.md in /public/models for precise instructions.
 
 ### Server Configuration
 
